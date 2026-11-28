@@ -1,13 +1,6 @@
 [
   {
     "source": "AtCoder",
-    "name": "AtCoder Beginner Contest 486",
-    "start": "2026-11-28T12:00+00:00",
-    "duration_min": 100,
-    "url": "https://atcoder.jp/contests/abc486"
-  },
-  {
-    "source": "AtCoder",
     "name": "AtCoder Heuristic Contest 075",
     "start": "2026-11-29T10:00+00:00",
     "duration_min": 240,
