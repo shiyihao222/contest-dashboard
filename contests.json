@@ -1,12 +1,5 @@
 [
   {
-    "source": "牛客",
-    "name": "牛客周赛 Round 172",
-    "start": "2026-11-29T19:00",
-    "duration_min": 120,
-    "url": "https://ac.nowcoder.com/acm/contest/144191"
-  },
-  {
     "source": "Codeforces",
     "name": "Kotlin Heroes: Practice 15",
     "start": "2026-12-01T14:30+00:00",
