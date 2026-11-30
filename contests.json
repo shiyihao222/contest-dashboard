@@ -21,6 +21,13 @@
     "url": "https://atcoder.jp/contests/abc487"
   },
   {
+    "source": "牛客",
+    "name": "牛客周赛 Round 173",
+    "start": "2026-12-06T19:00",
+    "duration_min": 120,
+    "url": "https://ac.nowcoder.com/acm/contest/145137"
+  },
+  {
     "source": "Codeforces",
     "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
     "start": "2026-12-08T11:00+00:00",
