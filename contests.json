@@ -21,6 +21,13 @@
     "url": "https://atcoder.jp/contests/abc487"
   },
   {
+    "source": "Codeforces",
+    "name": "Codeforces Round 1139 (Div. 2)",
+    "start": "2026-12-06T14:35+00:00",
+    "duration_min": 120,
+    "url": "https://codeforces.com/contest/2294"
+  },
+  {
     "source": "牛客",
     "name": "牛客周赛 Round 173",
     "start": "2026-12-06T19:00",
@@ -42,6 +49,13 @@
     "url": "https://codeforces.com/contest/2282"
   },
   {
+    "source": "牛客",
+    "name": "牛客练习赛161",
+    "start": "2026-12-11T19:00",
+    "duration_min": 150,
+    "url": "https://ac.nowcoder.com/acm/contest/145169"
+  },
+  {
     "source": "AtCoder",
     "name": "AtCoder Beginner Contest 488",
     "start": "2026-12-12T12:00+00:00",
@@ -61,6 +75,13 @@
     "start": "2026-12-14T14:35+00:00",
     "duration_min": 120,
     "url": "https://codeforces.com/contest/2293"
+  },
+  {
+    "source": "牛客",
+    "name": "牛客小白月赛142",
+    "start": "2026-12-18T19:00",
+    "duration_min": 120,
+    "url": "https://ac.nowcoder.com/acm/contest/145170"
   },
   {
     "source": "AtCoder",
