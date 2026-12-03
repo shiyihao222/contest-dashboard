@@ -63,6 +63,13 @@
     "url": "https://atcoder.jp/contests/agc080"
   },
   {
+    "source": "牛客",
+    "name": "牛客周赛 Round 174",
+    "start": "2026-12-13T19:00",
+    "duration_min": 120,
+    "url": "https://ac.nowcoder.com/acm/contest/145255"
+  },
+  {
     "source": "Codeforces",
     "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
     "start": "2026-12-14T14:35+00:00",
@@ -85,10 +92,24 @@
   },
   {
     "source": "AtCoder",
+    "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
+    "start": "2026-12-26T12:00+00:00",
+    "duration_min": 100,
+    "url": "https://atcoder.jp/contests/abc490"
+  },
+  {
+    "source": "AtCoder",
     "name": "AtCoder Grand Contest 081",
     "start": "2026-12-27T12:00+00:00",
     "duration_min": 180,
     "url": "https://atcoder.jp/contests/agc081"
+  },
+  {
+    "source": "AtCoder",
+    "name": "AtCoder Beginner Contest 491",
+    "start": "2027-01-02T12:00+00:00",
+    "duration_min": 100,
+    "url": "https://atcoder.jp/contests/abc491"
   },
   {
     "source": "AtCoder",
