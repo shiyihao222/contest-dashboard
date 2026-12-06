@@ -1,12 +1,5 @@
 [
   {
-    "source": "牛客",
-    "name": "牛客周赛 Round 173",
-    "start": "2026-12-06T19:00",
-    "duration_min": 120,
-    "url": "https://ac.nowcoder.com/acm/contest/145137"
-  },
-  {
     "source": "Codeforces",
     "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
     "start": "2026-12-08T11:00+00:00",
@@ -40,6 +33,13 @@
     "start": "2026-12-12T12:00+00:00",
     "duration_min": 100,
     "url": "https://atcoder.jp/contests/abc488"
+  },
+  {
+    "source": "Codeforces",
+    "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+    "start": "2026-12-13T08:05+00:00",
+    "duration_min": 300,
+    "url": "https://codeforces.com/contest/2296"
   },
   {
     "source": "AtCoder",
