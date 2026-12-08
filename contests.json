@@ -15,7 +15,7 @@
   },
   {
     "source": "Codeforces",
-    "name": "Codeforces Round (Div. 3)",
+    "name": "Codeforces Round 1140 (Div. 3)",
     "start": "2026-12-11T14:35+00:00",
     "duration_min": 135,
     "url": "https://codeforces.com/contest/2295"
@@ -61,6 +61,13 @@
     "start": "2026-12-14T14:35+00:00",
     "duration_min": 120,
     "url": "https://codeforces.com/contest/2293"
+  },
+  {
+    "source": "Codeforces",
+    "name": "Codeforces Round (Div. 2)",
+    "start": "2026-12-15T14:35+00:00",
+    "duration_min": 120,
+    "url": "https://codeforces.com/contest/2297"
   },
   {
     "source": "牛客",
