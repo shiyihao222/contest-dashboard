@@ -1,20 +1,6 @@
 [
   {
     "source": "Codeforces",
-    "name": "ICPC 2026 Online Challenge 2 powered by Huawei",
-    "start": "2026-12-08T11:00+00:00",
-    "duration_min": 20160,
-    "url": "https://codeforces.com/contest/2291"
-  },
-  {
-    "source": "Codeforces",
-    "name": "Kotlin Heroes: Episode 15",
-    "start": "2026-12-08T14:35+00:00",
-    "duration_min": 150,
-    "url": "https://codeforces.com/contest/2282"
-  },
-  {
-    "source": "Codeforces",
     "name": "Codeforces Round 1140 (Div. 3)",
     "start": "2026-12-11T14:35+00:00",
     "duration_min": 135,
@@ -82,6 +68,13 @@
     "start": "2026-12-20T12:00+00:00",
     "duration_min": 100,
     "url": "https://atcoder.jp/contests/abc489"
+  },
+  {
+    "source": "牛客",
+    "name": "牛客周赛 Round 175",
+    "start": "2026-12-20T19:00",
+    "duration_min": 120,
+    "url": "https://ac.nowcoder.com/acm/contest/145627"
   },
   {
     "source": "AtCoder",
