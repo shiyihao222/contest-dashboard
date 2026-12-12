@@ -1,26 +1,5 @@
 [
   {
-    "source": "Codeforces",
-    "name": "Codeforces Round 1140 (Div. 3)",
-    "start": "2026-12-11T14:35+00:00",
-    "duration_min": 135,
-    "url": "https://codeforces.com/contest/2295"
-  },
-  {
-    "source": "牛客",
-    "name": "牛客练习赛161",
-    "start": "2026-12-11T19:00",
-    "duration_min": 150,
-    "url": "https://ac.nowcoder.com/acm/contest/145169"
-  },
-  {
-    "source": "AtCoder",
-    "name": "HACK TO THE FUTURE 2027 10回目記念特別本選 オープンコンテスト",
-    "start": "2026-12-12T01:30+00:00",
-    "duration_min": 360,
-    "url": "https://atcoder.jp/contests/future-contest-2027-final-open"
-  },
-  {
     "source": "AtCoder",
     "name": "AtCoder Beginner Contest 488",
     "start": "2026-12-12T12:00+00:00",
