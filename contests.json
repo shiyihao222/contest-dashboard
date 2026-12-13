@@ -1,12 +1,5 @@
 [
   {
-    "source": "Codeforces",
-    "name": "2026-2027 ICPC, NERC, Northern Eurasia Finals (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
-    "start": "2026-12-13T08:05+00:00",
-    "duration_min": 300,
-    "url": "https://codeforces.com/contest/2296"
-  },
-  {
     "source": "AtCoder",
     "name": "AtCoder Grand Contest 080",
     "start": "2026-12-13T12:00+00:00",
@@ -29,7 +22,7 @@
   },
   {
     "source": "Codeforces",
-    "name": "Codeforces Round (Div. 2)",
+    "name": "Codeforces Round 1141 (Div. 2)",
     "start": "2026-12-15T14:35+00:00",
     "duration_min": 120,
     "url": "https://codeforces.com/contest/2297"
