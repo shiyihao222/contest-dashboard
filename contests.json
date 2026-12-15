@@ -1,13 +1,6 @@
 [
   {
     "source": "Codeforces",
-    "name": "Educational Codeforces Round 197 (Rated for Div. 2)",
-    "start": "2026-12-14T14:35+00:00",
-    "duration_min": 120,
-    "url": "https://codeforces.com/contest/2293"
-  },
-  {
-    "source": "Codeforces",
     "name": "Codeforces Round 1141 (Div. 2)",
     "start": "2026-12-15T14:35+00:00",
     "duration_min": 120,
@@ -19,6 +12,13 @@
     "start": "2026-12-18T19:00",
     "duration_min": 120,
     "url": "https://ac.nowcoder.com/acm/contest/145170"
+  },
+  {
+    "source": "Codeforces",
+    "name": "2026-2027 ICPC, SWERC (Unrated, Online Mirror, ICPC Rules, Teams Preferred)",
+    "start": "2026-12-20T09:05+00:00",
+    "duration_min": 300,
+    "url": "https://codeforces.com/contest/2299"
   },
   {
     "source": "AtCoder",
@@ -96,5 +96,12 @@
     "start": "2027-01-27T14:00",
     "duration_min": 240,
     "url": "https://ac.nowcoder.com/acm/contest/143814"
+  },
+  {
+    "source": "AtCoder",
+    "name": "The 4th Masters Championship-qual-",
+    "start": "2027-02-28T04:00+00:00",
+    "duration_min": 360,
+    "url": "https://atcoder.jp/contests/masters2027-qual"
   }
 ]
