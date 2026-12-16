@@ -1,12 +1,5 @@
 [
   {
-    "source": "Codeforces",
-    "name": "Codeforces Round 1141 (Div. 2)",
-    "start": "2026-12-15T14:35+00:00",
-    "duration_min": 120,
-    "url": "https://codeforces.com/contest/2297"
-  },
-  {
     "source": "牛客",
     "name": "牛客小白月赛142",
     "start": "2026-12-18T19:00",
@@ -36,10 +29,31 @@
   },
   {
     "source": "Codeforces",
-    "name": "Codeforces Round 1142 (Div. 3)",
+    "name": "Codeforces Round (Div. 1)",
     "start": "2026-12-22T14:35+00:00",
-    "duration_min": 135,
-    "url": "https://codeforces.com/contest/2298"
+    "duration_min": 180,
+    "url": "https://codeforces.com/contest/2302"
+  },
+  {
+    "source": "Codeforces",
+    "name": "Codeforces Round (Div. 2)",
+    "start": "2026-12-22T14:35+00:00",
+    "duration_min": 180,
+    "url": "https://codeforces.com/contest/2303"
+  },
+  {
+    "source": "Codeforces",
+    "name": "Codeforces Round (Div. 3)",
+    "start": "2026-12-22T14:35+00:00",
+    "duration_min": 180,
+    "url": "https://codeforces.com/contest/2304"
+  },
+  {
+    "source": "Codeforces",
+    "name": "Codeforces Round (Div. 3)",
+    "start": "2026-12-24T14:35+00:00",
+    "duration_min": 150,
+    "url": "https://codeforces.com/contest/2305"
   },
   {
     "source": "AtCoder",
@@ -56,6 +70,13 @@
     "url": "https://atcoder.jp/contests/abc490"
   },
   {
+    "source": "Codeforces",
+    "name": "Codeforces Round (Div. 2)",
+    "start": "2026-12-26T14:35+00:00",
+    "duration_min": 120,
+    "url": "https://codeforces.com/contest/2300"
+  },
+  {
     "source": "AtCoder",
     "name": "AtCoder Grand Contest 081",
     "start": "2026-12-27T12:00+00:00",
@@ -63,11 +84,25 @@
     "url": "https://atcoder.jp/contests/agc081"
   },
   {
+    "source": "Codeforces",
+    "name": "Good Bye 2026",
+    "start": "2026-12-29T14:35+00:00",
+    "duration_min": 180,
+    "url": "https://codeforces.com/contest/2301"
+  },
+  {
     "source": "AtCoder",
-    "name": "AtCoder Beginner Contest 491",
+    "name": "AtCoder Beginner Contest 491 (Promotion of Engineer Guild Fes)",
     "start": "2027-01-02T12:00+00:00",
     "duration_min": 100,
     "url": "https://atcoder.jp/contests/abc491"
+  },
+  {
+    "source": "AtCoder",
+    "name": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
+    "start": "2027-01-09T12:00+00:00",
+    "duration_min": 100,
+    "url": "https://atcoder.jp/contests/abc492"
   },
   {
     "source": "AtCoder",
