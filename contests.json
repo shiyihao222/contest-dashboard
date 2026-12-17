@@ -98,6 +98,20 @@
     "url": "https://atcoder.jp/contests/abc491"
   },
   {
+    "source": "Codeforces",
+    "name": "Hello 2027",
+    "start": "2027-01-05T14:35+00:00",
+    "duration_min": 180,
+    "url": "https://codeforces.com/contest/2306"
+  },
+  {
+    "source": "Codeforces",
+    "name": "Codeforces Round (Div. 2)",
+    "start": "2027-01-07T14:35+00:00",
+    "duration_min": 120,
+    "url": "https://codeforces.com/contest/2307"
+  },
+  {
     "source": "AtCoder",
     "name": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
     "start": "2027-01-09T12:00+00:00",
