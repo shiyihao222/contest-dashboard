@@ -1,12 +1,5 @@
 [
   {
-    "source": "牛客",
-    "name": "牛客周赛 Round 175",
-    "start": "2026-12-20T19:00",
-    "duration_min": 120,
-    "url": "https://ac.nowcoder.com/acm/contest/145627"
-  },
-  {
     "source": "Codeforces",
     "name": "Codeforces Round 1142 (Div. 1)",
     "start": "2026-12-22T14:35+00:00",
