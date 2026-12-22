@@ -78,6 +78,13 @@
   },
   {
     "source": "牛客",
+    "name": "牛客2026跨年场",
+    "start": "2026-12-31T21:00",
+    "duration_min": 185,
+    "url": "https://ac.nowcoder.com/acm/contest/144751"
+  },
+  {
+    "source": "牛客",
     "name": "牛客练习赛162",
     "start": "2027-01-01T19:00",
     "duration_min": 150,
