@@ -113,6 +113,13 @@
   },
   {
     "source": "AtCoder",
+    "name": "AAL Contest 002: Interactive 24",
+    "start": "2027-01-11T04:00+00:00",
+    "duration_min": 360,
+    "url": "https://atcoder.jp/contests/aalc002"
+  },
+  {
+    "source": "AtCoder",
     "name": "AtCoder Grand Contest 082",
     "start": "2027-01-17T12:00+00:00",
     "duration_min": 180,
