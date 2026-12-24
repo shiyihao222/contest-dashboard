@@ -98,6 +98,13 @@
     "url": "https://codeforces.com/contest/2307"
   },
   {
+    "source": "牛客",
+    "name": "牛客小白月赛143",
+    "start": "2027-01-08T19:00",
+    "duration_min": 120,
+    "url": "https://ac.nowcoder.com/acm/contest/146299"
+  },
+  {
     "source": "AtCoder",
     "name": "AtCoder Beginner Contest 492 (Promotion of Engineer Guild Fes)",
     "start": "2027-01-09T12:00+00:00",
