@@ -1,19 +1,5 @@
 [
   {
-    "source": "AtCoder",
-    "name": "AtCoder Heuristic Contest 076",
-    "start": "2026-12-26T06:00+00:00",
-    "duration_min": 240,
-    "url": "https://atcoder.jp/contests/ahc076"
-  },
-  {
-    "source": "AtCoder",
-    "name": "AtCoder Goods Programming Contest (AtCoder Beginner Contest 490)",
-    "start": "2026-12-26T12:00+00:00",
-    "duration_min": 100,
-    "url": "https://atcoder.jp/contests/abc490"
-  },
-  {
     "source": "Codeforces",
     "name": "Codeforces Round 1144 (Div. 2)",
     "start": "2026-12-26T14:35+00:00",
