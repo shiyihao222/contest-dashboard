@@ -1,12 +1,5 @@
 [
   {
-    "source": "AtCoder",
-    "name": "AtCoder Grand Contest 081",
-    "start": "2026-12-27T12:00+00:00",
-    "duration_min": 180,
-    "url": "https://atcoder.jp/contests/agc081"
-  },
-  {
     "source": "牛客",
     "name": "牛客周赛 Round 176",
     "start": "2026-12-27T19:00",
@@ -68,6 +61,13 @@
     "start": "2027-01-08T19:00",
     "duration_min": 120,
     "url": "https://ac.nowcoder.com/acm/contest/146299"
+  },
+  {
+    "source": "AtCoder",
+    "name": "AtCoder Heuristic Contest 077",
+    "start": "2027-01-09T06:00+00:00",
+    "duration_min": 240,
+    "url": "https://atcoder.jp/contests/ahc077"
   },
   {
     "source": "AtCoder",
