@@ -77,6 +77,13 @@
     "url": "https://atcoder.jp/contests/arc235"
   },
   {
+    "source": "牛客",
+    "name": "牛客周赛 Round 178",
+    "start": "2027-01-10T19:00",
+    "duration_min": 120,
+    "url": "https://ac.nowcoder.com/acm/contest/146425"
+  },
+  {
     "source": "AtCoder",
     "name": "AAL Contest 002: Interactive 24",
     "start": "2027-01-11T04:00+00:00",
